@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.noticedso/cli",
+  "name": "io.github.asknoticed/cli",
   "description": "Use the canonical noticed direct-tool MCP from stdio-only clients.",
   "version": "0.4.0",
   "repository": {
-    "url": "https://github.com/noticedso/cli",
+    "url": "https://github.com/asknoticed/cli",
     "source": "github"
   },
   "packages": [

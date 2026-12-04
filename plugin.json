@@ -8,7 +8,7 @@
     "url": "https://www.noticed.so"
   },
   "homepage": "https://www.noticed.so/developers",
-  "repository": "https://github.com/noticedso/cli",
+  "repository": "https://github.com/asknoticed/cli",
   "license": "MIT",
   "keywords": [
     "noticed",
