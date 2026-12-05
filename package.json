@@ -13,13 +13,13 @@
     "linkedin",
     "network-search"
   ],
-  "homepage": "https://github.com/noticedso/cli#readme",
+  "homepage": "https://github.com/asknoticed/cli#readme",
   "bugs": {
-    "url": "https://github.com/noticedso/cli/issues"
+    "url": "https://github.com/asknoticed/cli/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/noticedso/cli.git"
+    "url": "git+https://github.com/asknoticed/cli.git"
   },
   "license": "MIT",
   "author": "noticed (https://noticed.so)",
@@ -52,7 +52,7 @@
       "default": "./dist/mcp-server.js"
     }
   },
-  "mcpName": "io.github.noticedso/cli",
+  "mcpName": "io.github.asknoticed/cli",
   "scripts": {
     "build": "tsc",
     "check-types": "tsc --noEmit",

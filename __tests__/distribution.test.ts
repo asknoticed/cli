@@ -20,7 +20,7 @@ describe("portable agent distribution", () => {
       $schema: "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
       name: "noticed",
       version: packageManifest.version,
-      repository: "https://github.com/noticedso/cli",
+      repository: "https://github.com/asknoticed/cli",
       license: "MIT",
     });
     expect(Object.keys(plugin).sort()).toEqual(

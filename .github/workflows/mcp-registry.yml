@@ -2,7 +2,7 @@ name: Publish to MCP Registry
 
 # Publishes server.json to registry.modelcontextprotocol.io on every v* tag,
 # AFTER the npm publish workflow lands. Auth is via GitHub OIDC — the
-# `noticedso` org claim grants the `io.github.noticedso/*` namespace, no token
+# `asknoticed` org claim grants the `io.github.asknoticed/*` namespace, no token
 # needed. Duplicate (name@version) publishes are rejected by the registry, so
 # the workflow re-syncs server.json's version field from the git tag.
 

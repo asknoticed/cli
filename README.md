@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@noticed/cli.svg)](https://www.npmjs.com/package/@noticed/cli)
 [![npm downloads](https://img.shields.io/npm/dm/@noticed/cli.svg)](https://www.npmjs.com/package/@noticed/cli)
-[![CI](https://github.com/noticedso/cli/actions/workflows/ci.yml/badge.svg)](https://github.com/noticedso/cli/actions/workflows/ci.yml)
+[![CI](https://github.com/asknoticed/cli/actions/workflows/ci.yml/badge.svg)](https://github.com/asknoticed/cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 CLI, stdio compatibility bridge, and Claude Code plugin for [noticed](https://noticed.so) — search your network, manage relationships, and use the canonical noticed MCP from HTTP or stdio-only clients.
@@ -191,10 +191,10 @@ clients supported by the open [skills](https://skills.sh) ecosystem:
 
 ```bash
 # Inspect the skill before installation
-npx skills add noticedso/cli --list
+npx skills add asknoticed/cli --list
 
 # Install globally for Codex and Claude Code
-npx skills add noticedso/cli --skill noticed-search -g \
+npx skills add asknoticed/cli --skill noticed-search -g \
   --agent codex --agent claude-code -y
 ```
 
@@ -207,7 +207,7 @@ stdio bridge; configure `NOTICED_API_KEY` in the client environment or run
 To install the Claude Code compatibility plugin directly from source:
 
 ```bash
-git clone https://github.com/noticedso/cli ~/.claude/plugins/noticed
+git clone https://github.com/asknoticed/cli ~/.claude/plugins/noticed
 # restart Claude Code
 ```
 
@@ -387,7 +387,7 @@ noticed search "AI engineers"
 noticed mcp
 ```
 
-The source for the hosted service lives at https://github.com/noticedso/noticed.
+The source for the hosted service lives at https://github.com/asknoticed/noticed.
 
 ---
 
