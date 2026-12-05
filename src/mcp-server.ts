@@ -12,6 +12,7 @@ import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 
 const DEFAULT_MCP_URL = "https://mcp.noticed.so/api/mcp";
+const ASKNOTICED_MCP_URL = "https://mcp.asknoticed.com/api/mcp";
 const AUTH_HEADER_ENV = "NOTICED_MCP_REMOTE_AUTHORIZATION";
 
 type LogLevel = "debug" | "info" | "warn" | "error";
@@ -45,12 +46,14 @@ function resolveMcpUrl(env: NodeJS.ProcessEnv): URL {
     env["NOTICED_API_URL"]?.trim() ?? env["NOTICED_BASE_URL"]?.trim();
   if (selfHostedBaseUrl) {
     const baseUrl = new URL(selfHostedBaseUrl);
-    if (
-      baseUrl.protocol === "https:" &&
-      (baseUrl.hostname === "noticed.so" ||
-        baseUrl.hostname === "www.noticed.so")
-    ) {
-      return new URL(DEFAULT_MCP_URL);
+    if (baseUrl.protocol === "https:") {
+      if (baseUrl.hostname === "noticed.so" || baseUrl.hostname === "www.noticed.so") {
+        return new URL(DEFAULT_MCP_URL);
+      }
+      // The same hosted service under its new domain (NT-340).
+      if (baseUrl.hostname === "asknoticed.com" || baseUrl.hostname === "www.asknoticed.com") {
+        return new URL(ASKNOTICED_MCP_URL);
+      }
     }
     return new URL("/api/mcp", baseUrl);
   }

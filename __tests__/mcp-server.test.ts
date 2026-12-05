@@ -71,6 +71,21 @@ describe("noticed MCP stdio proxy", () => {
     },
   );
 
+  it.each(["https://asknoticed.com", "https://www.asknoticed.com/"])(
+    "maps the hosted app URL %s to the asknoticed MCP host",
+    (hostedAppUrl) => {
+      const config = buildMcpProxyLaunchConfig({
+        env: {
+          NOTICED_API_KEY: "nk_live_test",
+          NOTICED_API_URL: hostedAppUrl,
+        },
+        proxyEntrypoint: "/tmp/mcp-remote/dist/proxy.js",
+      });
+
+      expect(config.args).toContain("https://mcp.asknoticed.com/api/mcp");
+    },
+  );
+
   it("allows an explicitly configured HTTP endpoint for local self-hosting", () => {
     const config = buildMcpProxyLaunchConfig({
       env: {
