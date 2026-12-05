@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires Node.js 20.18.1+, network access, and a noticed API key for production data.
 metadata:
   author: noticed
-  version: "0.4.1"
+  version: "0.4.2"
 allowed-tools: Bash(noticed:*)
 ---
 
