@@ -1,6 +1,6 @@
 {
   "name": "@noticed/cli",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "CLI and stdio bridge for the canonical noticed MCP — search your network, manage relationships, and use noticed from AI clients.",
   "keywords": [
     "noticed",
