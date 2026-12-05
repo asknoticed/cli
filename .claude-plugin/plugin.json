@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "noticed",
   "description": "Search your developer network, trace connections, and use the canonical noticed MCP through a stdio compatibility bridge. Bundles a CLI, an MCP bridge, and a Claude Code skill.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": { "name": "noticed", "url": "https://noticed.so" },
   "homepage": "https://github.com/asknoticed/cli",
   "repository": "https://github.com/asknoticed/cli",
